@@ -56,7 +56,7 @@ export function Footer() {
           <div>
             <h3 className="font-semibold mb-4">Project Info</h3>
             <ul className="space-y-2 text-sm opacity-80">
-              <li>Team: SIH2025Kochi</li>
+              <li>Team: CodeGenius</li>
               <li>Organization: KMRL</li>
               <li>Competition: SIH 2025</li>
               <li>Status: Production Ready</li>
@@ -65,7 +65,7 @@ export function Footer() {
         </div>
 
         <div className="border-t border-primary-foreground/20 mt-8 pt-8 flex flex-col md:flex-row justify-between items-center">
-          <div className="text-sm opacity-80">© 2025 Team SIH2025Kochi. Smart India Hackathon 2025 Project.</div>
+          <div className="text-sm opacity-80">© 2025 Team CodeGenius. Smart India Hackathon 2025 Project.</div>
           <div className="flex items-center space-x-4 mt-4 md:mt-0">
             <a
               href="https://github.com/utkarshkgithub/SIH2025Kochi"

@@ -5,7 +5,7 @@ import { Github, ExternalLink, Award, Calendar, MapPin } from "lucide-react"
 
 export function TeamSection() {
   const projectDetails = {
-    team: "SIH2025Kochi",
+    team: "CodeGenius",
     competition: "Smart India Hackathon 2025",
     date: "September 2025",
     organization: "Kochi Metro Rail Limited (KMRL)",
@@ -62,7 +62,7 @@ export function TeamSection() {
           </Badge>
           <h2 className="text-3xl md:text-4xl font-bold mb-6">Smart India Hackathon 2025</h2>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto text-balance">
-            Developed by Team SIH2025Kochi for Kochi Metro Rail Limited, showcasing cutting-edge AI innovation in public
+            Developed by Team CodeGenius for Kochi Metro Rail Limited, showcasing cutting-edge AI innovation in public
             transportation
           </p>
         </div>

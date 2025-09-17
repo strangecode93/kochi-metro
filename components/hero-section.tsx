@@ -38,7 +38,7 @@ export function HeroSection() {
             </div>
             <div className="flex items-center justify-center space-x-2">
               <Users className="w-5 h-5 text-accent" />
-              <span className="font-semibold">Team SIH2025Kochi</span>
+              <span className="font-semibold">Team CodeGenius</span>
             </div>
             <div className="flex items-center justify-center space-x-2">
               <Award className="w-5 h-5 text-accent" />
